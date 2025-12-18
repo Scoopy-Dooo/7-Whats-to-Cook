@@ -1,0 +1,74 @@
+/*  ? my variables  */
+:root {
+  --main-color: #ff5900;
+  --main-subtle-color: #fcd3bd;
+}
+body {
+font-family: system-ui,  sans-serif;
+}
+.bg-main {
+  background-color: var(--main-color);
+}
+.bg-main-subtle {
+  background-color: var(--main-subtle-color);
+}
+.text-main {
+  color: var(--main-color) !important;
+}
+.border-main {
+  border-color: var(--main-color) !important;
+}
+.border-main-subtle {
+  border-color: var(--main-subtle-color) !important;
+}
+.my-shadow-1 {
+  box-shadow: 0 1px 10px rgba(79, 79, 79, 0.29);
+}
+.fs-sm {
+  font-size: 0.875rem;
+}
+.fs-xs {
+  font-size: 0.75rem;
+}
+
+/* nav figcaption{
+ 
+} */
+/* ! navbar styling */
+nav .navbar-toggler:hover {
+  color: var(--main-color) !important;
+}
+.w-fit {
+  width: fit-content !important;
+}
+figure {
+  width: 40px;
+  padding: 0.1rem;
+}
+
+
+/* !main */
+main .card-footer button{
+background-image: linear-gradient( to right ,  #ff8b43, #ff741d 30% , var(--main-color)) !important;
+transition: all .3s ease-out; 
+}
+main .card-footer button:hover{
+    transform: scale(1.05);
+    background-image: linear-gradient( to right ,  var(--main-color), var(--main-color) , var(--main-color)) !important;
+}
+
+main .card .nav-item:hover .nav-link{
+  color: rgba(0, 0, 0, 0.671) !important;
+}
+main .card .nav-item .nav-link.active{
+  color: var(--main-color) !important;
+  border-bottom: 2px solid var(--main-color) !important;
+}
+main .main-img , main .main-content {
+  height: 80vh !important;
+}
+::-webkit-scrollbar-thumb{
+  display: none !important;
+  background-color: transparent !important;
+  color: red;
+}

@@ -1,0 +1,79 @@
+/* ! mobile first media querry */
+/* // X-Small devices (portrait phones, less than 576px) */
+/* // No media query for `xs` since this is the default in Bootstrap */
+
+/* // Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+}
+
+/* // Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+ 
+}
+
+/* // Large devices (desktops, 992px and up) */
+@media (min-width: 1024px) {
+  main .main-content{
+   height: 80vh !important;
+overflow-y: scroll;
+scrollbar-color:  var(--main-subtle-color) transparent !important;
+ } 
+.p-4.rounded-4.bg-warning.bg-opacity-10{
+  height:300px !important ;
+  overflow-y: scroll;
+}
+
+     nav .navbar-collapse {
+    border: 0 !important;
+  }
+  main .card .card-footer button {
+    width: fit-content !important;
+  }
+  main .main-img img,
+  main .main-img.rounded-4 {
+    border-top-right-radius: 0 !important;
+    border-bottom-left-radius: var(--bs-border-radius-xl) !important;
+  }
+  main .main-content.rounded-4 {
+    border-top-right-radius: var(--bs-border-radius-xl) !important;
+    border-bottom-left-radius: 0 !important;
+  }
+}
+@media (min-width: 1200px) {
+}
+
+/*  X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1280px) {
+}
+
+/* // XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+}
+
+/* ! desktop first */
+/*  
+
+                !                   !                 
+              !   !                !   !                                     
+            !       !             !      !  
+          !           !         !          !
+        !               !     !              !
+       !                   !                  !
+       !                                       !
+       !                                       !
+        !                                      !
+         !                                    !
+          !                                 !
+            !                            !
+               !                      !
+                  !                 !
+                     !           !
+                        !     !
+                           !
+                           
+
+*/
+
+
+
+  /*  ?  nothing here 😊 */
